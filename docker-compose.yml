@@ -1,0 +1,6 @@
+services:
+  vault-app:
+    build:
+      context: .
+      dockerfile: docker/Dockerfile
+    container_name: auth-vault
